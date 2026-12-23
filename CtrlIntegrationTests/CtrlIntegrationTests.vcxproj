@@ -69,6 +69,7 @@
     <ClCompile Include="TestStackBitVector.cpp" />
     <ClCompile Include="TestHelper.cpp" />
     <ClCompile Include="TestStackQueue.cpp" />
+    <ClCompile Include="TestStackSet.cpp" />
     <ClCompile Include="TestStackVector.cpp" />
   </ItemGroup>
   <ItemGroup>

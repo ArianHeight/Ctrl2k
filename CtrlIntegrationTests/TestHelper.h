@@ -51,6 +51,11 @@ public:
         return val == other.val;
     }
 
+    inline bool operator<(const MoveTester& other) const
+    {
+        return val < other.val;
+    }
+
     inline id_t get_id() const { return id; }
 };
 
